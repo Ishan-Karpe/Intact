@@ -102,10 +102,5 @@ Each step was committed and pushed before the next could see new data. `git log 
 
 ## Credits
 
-<<<<<<< HEAD
 - Source sections: [MedlinePlus](https://medlineplus.gov) health topics, U.S. National Library of Medicine (public domain).
 - Built with Claude Code. ChatGPT produced the rewrites under test and isn't part of the app.
-=======
-- Source sections in `data/`: health topic summaries, which MedlinePlus lists as public domain. Source: [MedlinePlus](https://medlineplus.gov), National Library of Medicine.
-- Built with Claude Code, which wrote most of the code and tests to my specifications. ChatGPT produced the rewrites under test and isn't part of the app.
->>>>>>> 5e176a1 (Add where the source sections come from)
