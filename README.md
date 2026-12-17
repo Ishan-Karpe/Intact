@@ -103,4 +103,4 @@ Each step was committed and pushed before the next could see new data. `git log 
 ## Credits
 
 - Source sections: [MedlinePlus](https://medlineplus.gov) health topics, U.S. National Library of Medicine (public domain).
-- Built with Claude Code, which wrote most of the code and tests to my specifications. ChatGPT produced the rewrites under test and isn't part of the app.
+- Built with Claude Code. ChatGPT produced the rewrites under test and isn't part of the app.
